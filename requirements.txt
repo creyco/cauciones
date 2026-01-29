@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+selenium
+webdriver-manager
+pandas
+apscheduler
+jinja2
+python-dotenv

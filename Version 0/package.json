@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@ai-sdk/deepseek": "^2.0.13",
+    "react-native-dotenv": "^3.4.11"
+  }
+}
